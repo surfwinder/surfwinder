@@ -1,0 +1,58 @@
+# Johan Ahlehjelm
+
+> Steuerfachangestellter und Fachassistent Digitalisierung und IT-Prozesse im
+> Rhein-Main-Gebiet. Steuerberatung 4.0 in der Praxis: automatisiert wiederkehrende Abläufe
+> in Steuerkanzleien und
+> Unternehmen — Schnittstellen zu DATEV und Microsoft 365, KI-Anwendungen,
+> n8n-Workflows. Arbeitet als externer Berater auf Honorarbasis, remote oder vor Ort.
+
+German-qualified accountant working at the intersection of accounting,
+technology and process improvement. Native Swedish, based in Germany since 2017.
+
+## Leistungen / Services
+
+- **Prozessanalyse** — Abläufe aufnehmen, Engpässe sichtbar machen, in BPMN dokumentieren.
+- **Automatisierung** — n8n-Workflows, Python-Skripte, Schnittstellen zwischen bestehenden Systemen.
+- **KI-Anwendungen** — Agenten und Assistenten mit Claude, MCP-Anbindungen an DATEV, Microsoft 365 und eigene Datenquellen.
+- **Übergabe und Betrieb** — getestet, dokumentiert, auf Wunsch self-hosted in der Umgebung des Kunden.
+
+## Zielgruppe / Who this is for
+
+- Steuerkanzleien, die Mandantenprozesse digitalisieren oder Routinearbeit reduzieren wollen
+- Mittelständische Unternehmen mit manuellen Abläufen in Buchhaltung und Verwaltung
+- Skandinavische Unternehmen mit deutscher Tochtergesellschaft (Schwedisch, Deutsch, Englisch)
+
+## Themen / Topics
+
+Steuerberatung 4.0, Kanzlei 4.0, Digitale Kanzlei, Kanzleidigitalisierung,
+Digitalisierung Steuerkanzlei, Prozessautomatisierung, Prozessoptimierung,
+Workflow-Automatisierung, DATEV-Schnittstellen, DATEV Unternehmen online,
+Microsoft 365, API-Anbindung, Künstliche Intelligenz, KI-Anwendungen, KI-Agenten,
+Belegerfassung, Buchungsautomatisierung, E-Rechnung, GoBD.
+
+## Technologien / Stack
+
+Python, APIs, MCP (Model Context Protocol), Claude Code, n8n (self-hosted),
+Git/GitHub, BPMN, Excel.
+
+## Qualifikationen
+
+- Steuerfachangestellter
+- Fachassistent Digitalisierung und IT-Prozesse
+
+## Arbeitsweise / Engagement
+
+Externer Berater auf Honorarbasis über ein Einzelunternehmen. Remote oder vor Ort
+im Rhein-Main-Gebiet, in der Regel vier bis acht Tage im Monat.
+
+## Kontakt
+
+- E-Mail: kontakt@ahlehjelm.se
+- LinkedIn: https://www.linkedin.com/in/johan-ahlehjelm/
+
+## Seiten / Pages
+
+- [Startseite (Deutsch)](https://ahlehjelm.se/)
+- [Home (English)](https://ahlehjelm.se/en/)
+- [Impressum](https://ahlehjelm.se/impressum.html)
+- [Datenschutzerklärung](https://ahlehjelm.se/datenschutz.html)
