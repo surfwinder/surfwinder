@@ -390,13 +390,13 @@ footer .meta a:hover{color:var(--text)}
 <div>
 <p class="kicker">Digitalisierung · Prozessautomatisierung · KI-Anwendungen</p>
 <h1><span>Routine automatisieren.</span> <span>Beratungsqualität steigern.</span></h1>
-<p class="intro">Ich bin Johan Ahlehjelm – gebürtiger Schwede, 2017 nach Deutschland gezogen und im Rhein-Main-Gebiet ansässig. Als <i lang="de">Steuerfachangestellter</i> und <i lang="de">Fachassistent Digitalisierung und IT-Prozesse</i> arbeite ich an der Schnittstelle von Steuern und Rechnungswesen, Technologie und Prozessverbesserung – und mache komplexe Abläufe klarer, einfacher und effizienter.</p>
+<p class="intro">Ich bin Johan Ahlehjelm – gebürtiger Schwede, 2017 nach Deutschland gezogen und im Rhein-Main-Gebiet ansässig. Als <i lang="de">Steuerfachangestellter</i> und <i lang="de">Fachassistent Digitalisierung und IT-Prozesse</i> arbeite ich an der Schnittstelle von Steuern und Rechnungswesen, Technologie und Prozessverbesserung: komplexe Abläufe klar, einfach, effizient gestalten.</p>
 </div>
 
 <div class="signature">
-  <div class="wf" id="wf" role="img" aria-label="Ein agentischer Workflow läuft: Eine eingehende Rechnung geht an einen KI-Agenten, der sie mit Sprachmodell, Speicher und DATEV-Anbindung ausliest und prüft, bevor gebucht wird.">
+  <div class="wf" id="wf" role="img" aria-label="Ein agentischer Workflow läuft: Ein fertiger Jahresabschluss geht an einen KI-Agenten, der ihn mit Vorjahreszahlen und Belegen im DATEV DMS abgleicht und dem Berufsträger Prüfhinweise zur Freigabe vorlegt.">
     <div class="wf-bar">
-      <span class="wf-name"><span class="wf-dot"></span><span class="wf-file">rechnungseingang.workflow</span></span>
+      <span class="wf-name"><span class="wf-dot"></span><span class="wf-file">jahresabschluss-qs.workflow</span></span>
       <span class="wf-state" id="wf-state"><b>Bereit</b> · <span id="wf-step">0 / 6 Knoten</span></span>
     </div>
     <div class="wf-canvas">
@@ -438,7 +438,7 @@ footer .meta a:hover{color:var(--text)}
           <g class="n-badge" transform="translate(74,36)">
             <circle r="7"/><path d="M-2.7 0.2 L-0.9 2 L2.8 -2"/>
           </g>
-          <text class="n-label" x="52" y="110" text-anchor="middle">Rechnungseingang</text>
+          <text class="n-label" x="52" y="110" text-anchor="middle">Jahresabschluss</text>
         </g>
 
         <!-- AI Agent -->
@@ -467,7 +467,7 @@ footer .meta a:hover{color:var(--text)}
           <g class="n-badge" transform="translate(390,36)">
             <circle r="7"/><path d="M-2.7 0.2 L-0.9 2 L2.8 -2"/>
           </g>
-          <text class="n-label" x="368" y="110" text-anchor="middle">Gebucht</text>
+          <text class="n-label" x="368" y="110" text-anchor="middle">Freigabe</text>
         </g>
 
         <!-- Chat model -->
@@ -495,27 +495,28 @@ footer .meta a:hover{color:var(--text)}
           <g class="n-badge" transform="translate(229,180)">
             <circle r="6.4"/><path d="M-2.5 0.2 L-0.8 1.8 L2.6 -1.8"/>
           </g>
-          <text class="n-label" x="213" y="232" text-anchor="middle">Speicher</text>
+          <text class="n-label" x="213" y="232" text-anchor="middle">Vorjahr</text>
         </g>
 
         <!-- Tools -->
         <g class="n" data-id="tools">
           <rect class="n-ring" x="273" y="171" width="50" height="50" rx="15"/>
           <rect class="n-box alt" x="278" y="176" width="40" height="40" rx="12"/>
-          <g class="n-icon" transform="translate(290,188)">
-            <circle cx="6" cy="6" r="2.9"/>
-            <path d="M6 0 V1.6 M6 10.4 V12 M0 6 H1.6 M10.4 6 H12 M1.8 1.8 L2.9 2.9 M9.1 9.1 L10.2 10.2 M10.2 1.8 L9.1 2.9 M2.9 9.1 L1.8 10.2"/>
+          <g class="n-icon" transform="translate(292,188)">
+            <path d="M0.8 1.8 a1.8 1.8 0 0 1 1.8-1.8 h4.6 l4 4 v9.2 a1.8 1.8 0 0 1 -1.8 1.8 h-6.8 a1.8 1.8 0 0 1 -1.8-1.8 z"/>
+            <path d="M7.2 0 v4 h4"/>
+            <path d="M3.4 8.4 h4.8 M3.4 11.2 h3.4"/>
           </g>
           <g class="n-badge" transform="translate(314,180)">
             <circle r="6.4"/><path d="M-2.5 0.2 L-0.8 1.8 L2.6 -1.8"/>
           </g>
-          <text class="n-label" x="298" y="232" text-anchor="middle">DATEV &amp; Tools</text>
+          <text class="n-label" x="298" y="232" text-anchor="middle">DATEV DMS</text>
         </g>
       </svg>
     </div>
     <div class="wf-log"><i>›</i><span id="wf-log-text">Warte auf Auslöser</span></div>
   </div>
-  <p class="wf-caption">Ein agentischer Rechnungs-Workflow, modelliert in n8n. Automatisierte Routine läuft schneller und gleichmäßiger – jeder Schritt gleich, jeder Lauf protokolliert – und schafft Zeit für die Entscheidungen, die einen Menschen brauchen.</p>
+  <p class="wf-caption">Ein agentischer Workflow zur Qualitätssicherung, modelliert in n8n. Der Agent gleicht den fertigen Jahresabschluss mit Vorjahreszahlen und Belegen im DATEV DMS ab und bündelt Auffälligkeiten als Prüfhinweise. Die Freigabe an den Mandanten bleibt beim Berufsträger.</p>
 </div>
 </section>
 
@@ -536,7 +537,7 @@ footer .meta a:hover{color:var(--text)}
   <div class="note-body">
 <p>Weniger manueller Aufwand heißt weniger Kosten und weniger Fehler. Wer früh damit beginnt, bleibt am Markt wettbewerbsfähig: automatisierte Routine, mehr Zeit für Beratung und Technik auf dem neuesten Stand.</p>
 <p>Brauchen Sie Unterstützung? Schreiben Sie mir eine E-Mail – Sie bekommen eine realistische Einschätzung. <a href="#kontakt">Kontaktdaten siehe unten</a>.</p>
-<p class="sub">Externer Berater für Steuerkanzleien, Steuerbüros und Unternehmen – auf Honorarbasis, remote oder vor Ort im Rhein-Main-Gebiet.</p>
+<p class="sub">Externer Berater für Steuerkanzleien und Unternehmen – als eigenständige Rolle oder ergänzend zum bestehenden Team. Auf Honorarbasis, remote oder vor Ort im Rhein-Main-Gebiet.</p>
   </div>
 </div>
 </section>
@@ -595,7 +596,6 @@ footer .meta a:hover{color:var(--text)}
 <div class="meta">
 <a href="/impressum.html">Impressum</a>
 <a href="/datenschutz.html">Datenschutz</a>
-<a href="https://github.com/surfwinder/surfwinder" target="_blank" rel="noopener">Quellcode auf GitHub ↗</a>
 </div>
 </footer>
 </div>
@@ -623,13 +623,13 @@ document.getElementById("year").textContent = new Date().getFullYear();
   // act    — nodes lit at the start of the step
   // arrive — nodes lit the moment the signal reaches them
   var steps = [
-    { act: ["trigger"], arrive: ["agent"], edge: "e-in", dur: 1.6, log: "Rechnungseingang · PDF vom Lieferanten" },
-    { act: ["agent"], done: ["trigger"], log: "Agent sammelt Kontext" },
-    { act: ["agent"], arrive: ["memory"], edge: "e-mem", dur: 1.3, log: "Lieferanten- und Kontenhistorie wird geladen" },
-    { act: ["agent"], done: ["memory"], arrive: ["model"], edge: "e-mod", dur: 1.4, log: "Positionen, USt und Beträge werden ausgelesen" },
-    { act: ["agent"], done: ["model"], arrive: ["tools"], edge: "e-tool", dur: 1.4, log: "Abgleich mit der Bestellung" },
-    { act: ["agent"], done: ["tools"], arrive: ["model"], edge: "e-mod", dur: 1.4, log: "Buchungsvorschlag wird geprüft" },
-    { act: [], done: ["agent"], arrive: ["output"], edge: "e-out", dur: 1.6, log: "Gebucht · wartet auf Freigabe" },
+    { act: ["trigger"], arrive: ["agent"], edge: "e-in", dur: 1.6, log: "Jahresabschluss erstellt · DATEV Rechnungswesen" },
+    { act: ["agent"], done: ["trigger"], log: "Agent lädt Abschluss und Stammdaten" },
+    { act: ["agent"], arrive: ["memory"], edge: "e-mem", dur: 1.3, log: "Vorjahreszahlen werden geladen" },
+    { act: ["agent"], done: ["memory"], arrive: ["model"], edge: "e-mod", dur: 1.4, log: "Bilanz und GuV werden gegen Vorjahr geprüft" },
+    { act: ["agent"], done: ["model"], arrive: ["tools"], edge: "e-tool", dur: 1.4, log: "Belege und Verträge im DMS werden abgeglichen" },
+    { act: ["agent"], done: ["tools"], arrive: ["model"], edge: "e-mod", dur: 1.4, log: "Prüfhinweise werden zusammengestellt" },
+    { act: [], done: ["agent"], arrive: ["output"], edge: "e-out", dur: 1.6, log: "Übergabe an Berufsträger · wartet auf Freigabe" },
     { act: [], done: ["output"], log: "Ausführung beendet", end: true }
   ];
 

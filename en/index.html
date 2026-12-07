@@ -394,9 +394,9 @@ footer .meta a:hover{color:var(--text)}
 </div>
 
 <div class="signature">
-  <div class="wf" id="wf" role="img" aria-label="An agentic workflow running: an incoming invoice is passed to an AI agent, which uses a chat model, memory and ledger tools to extract and validate the booking before it is posted.">
+  <div class="wf" id="wf" role="img" aria-label="An agentic workflow running: completed annual accounts are passed to an AI agent, which checks them against prior-year figures and supporting documents in DATEV DMS and hands review notes to the accountant for sign-off.">
     <div class="wf-bar">
-      <span class="wf-name"><span class="wf-dot"></span><span class="wf-file">invoice-intake.workflow</span></span>
+      <span class="wf-name"><span class="wf-dot"></span><span class="wf-file">year-end-qa.workflow</span></span>
       <span class="wf-state" id="wf-state"><b>Ready</b> · <span id="wf-step">0 / 6 nodes</span></span>
     </div>
     <div class="wf-canvas">
@@ -438,7 +438,7 @@ footer .meta a:hover{color:var(--text)}
           <g class="n-badge" transform="translate(74,36)">
             <circle r="7"/><path d="M-2.7 0.2 L-0.9 2 L2.8 -2"/>
           </g>
-          <text class="n-label" x="52" y="110" text-anchor="middle">Invoice received</text>
+          <text class="n-label" x="52" y="110" text-anchor="middle">Annual accounts</text>
         </g>
 
         <!-- AI Agent -->
@@ -467,7 +467,7 @@ footer .meta a:hover{color:var(--text)}
           <g class="n-badge" transform="translate(390,36)">
             <circle r="7"/><path d="M-2.7 0.2 L-0.9 2 L2.8 -2"/>
           </g>
-          <text class="n-label" x="368" y="110" text-anchor="middle">Posted to ledger</text>
+          <text class="n-label" x="368" y="110" text-anchor="middle">Sign-off</text>
         </g>
 
         <!-- Chat model -->
@@ -495,27 +495,28 @@ footer .meta a:hover{color:var(--text)}
           <g class="n-badge" transform="translate(229,180)">
             <circle r="6.4"/><path d="M-2.5 0.2 L-0.8 1.8 L2.6 -1.8"/>
           </g>
-          <text class="n-label" x="213" y="232" text-anchor="middle">Memory</text>
+          <text class="n-label" x="213" y="232" text-anchor="middle">Prior year</text>
         </g>
 
         <!-- Tools -->
         <g class="n" data-id="tools">
           <rect class="n-ring" x="273" y="171" width="50" height="50" rx="15"/>
           <rect class="n-box alt" x="278" y="176" width="40" height="40" rx="12"/>
-          <g class="n-icon" transform="translate(290,188)">
-            <circle cx="6" cy="6" r="2.9"/>
-            <path d="M6 0 V1.6 M6 10.4 V12 M0 6 H1.6 M10.4 6 H12 M1.8 1.8 L2.9 2.9 M9.1 9.1 L10.2 10.2 M10.2 1.8 L9.1 2.9 M2.9 9.1 L1.8 10.2"/>
+          <g class="n-icon" transform="translate(292,188)">
+            <path d="M0.8 1.8 a1.8 1.8 0 0 1 1.8-1.8 h4.6 l4 4 v9.2 a1.8 1.8 0 0 1 -1.8 1.8 h-6.8 a1.8 1.8 0 0 1 -1.8-1.8 z"/>
+            <path d="M7.2 0 v4 h4"/>
+            <path d="M3.4 8.4 h4.8 M3.4 11.2 h3.4"/>
           </g>
           <g class="n-badge" transform="translate(314,180)">
             <circle r="6.4"/><path d="M-2.5 0.2 L-0.8 1.8 L2.6 -1.8"/>
           </g>
-          <text class="n-label" x="298" y="232" text-anchor="middle">DATEV &amp; tools</text>
+          <text class="n-label" x="298" y="232" text-anchor="middle">DATEV DMS</text>
         </g>
       </svg>
     </div>
     <div class="wf-log"><i>›</i><span id="wf-log-text">Waiting for trigger</span></div>
   </div>
-  <p class="wf-caption">An agentic invoice workflow, modelled in n8n. Automating routine work makes it faster and more consistent — every step runs the same way and leaves a record — and gives the time back to the decisions that need a person.</p>
+  <p class="wf-caption">An agentic quality-assurance workflow, modelled in n8n. The agent checks the completed annual accounts against prior-year figures and supporting documents in DATEV DMS and collects anything unusual as review notes. Releasing them to the client stays with the accountant.</p>
 </div>
 </section>
 
@@ -536,7 +537,7 @@ footer .meta a:hover{color:var(--text)}
   <div class="note-body">
 <p>Less manual work means lower costs and fewer errors. Starting early keeps you competitive: automated routine work, more time for advisory work, and technology that stays current.</p>
 <p>Need help with any of this? Send me an email — you’ll get a realistic assessment. <a href="#kontakt">Contact details below</a>.</p>
-<p class="sub">External consultant for tax firms and companies — on a fee basis, remote or on site in the Rhein-Main area.</p>
+<p class="sub">External consultant for tax firms and companies — as a standalone role or alongside your existing team. On a fee basis, remote or on site in the Rhein-Main area.</p>
   </div>
 </div>
 </section>
@@ -595,7 +596,6 @@ footer .meta a:hover{color:var(--text)}
 <div class="meta">
 <a href="/impressum.html">Impressum</a>
 <a href="/datenschutz.html">Privacy</a>
-<a href="https://github.com/surfwinder/surfwinder" target="_blank" rel="noopener">Source on GitHub ↗</a>
 </div>
 </footer>
 </div>
@@ -623,13 +623,13 @@ document.getElementById("year").textContent = new Date().getFullYear();
   // act    — nodes lit at the start of the step
   // arrive — nodes lit the moment the signal reaches them
   var steps = [
-    { act: ["trigger"], arrive: ["agent"], edge: "e-in", dur: 1.6, log: "Invoice received · PDF from vendor" },
-    { act: ["agent"], done: ["trigger"], log: "Agent building context" },
-    { act: ["agent"], arrive: ["memory"], edge: "e-mem", dur: 1.3, log: "Loading vendor and account history" },
-    { act: ["agent"], done: ["memory"], arrive: ["model"], edge: "e-mod", dur: 1.4, log: "Reading line items, VAT and totals" },
-    { act: ["agent"], done: ["model"], arrive: ["tools"], edge: "e-tool", dur: 1.4, log: "Matching against the purchase order" },
-    { act: ["agent"], done: ["tools"], arrive: ["model"], edge: "e-mod", dur: 1.4, log: "Checking the proposal against the match" },
-    { act: [], done: ["agent"], arrive: ["output"], edge: "e-out", dur: 1.6, log: "Posted to ledger · awaiting approval" },
+    { act: ["trigger"], arrive: ["agent"], edge: "e-in", dur: 1.6, log: "Annual accounts completed · DATEV Rechnungswesen" },
+    { act: ["agent"], done: ["trigger"], log: "Agent loading statements and master data" },
+    { act: ["agent"], arrive: ["memory"], edge: "e-mem", dur: 1.3, log: "Loading prior-year figures" },
+    { act: ["agent"], done: ["memory"], arrive: ["model"], edge: "e-mod", dur: 1.4, log: "Checking balance sheet and P&L against prior year" },
+    { act: ["agent"], done: ["model"], arrive: ["tools"], edge: "e-tool", dur: 1.4, log: "Matching documents and contracts in the DMS" },
+    { act: ["agent"], done: ["tools"], arrive: ["model"], edge: "e-mod", dur: 1.4, log: "Compiling review notes" },
+    { act: [], done: ["agent"], arrive: ["output"], edge: "e-out", dur: 1.6, log: "Handed to the accountant · awaiting sign-off" },
     { act: [], done: ["output"], log: "Execution finished", end: true }
   ];
 
